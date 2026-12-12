@@ -4,6 +4,7 @@ services:
     runtime: docker
     plan: free
     region: virginia # same area as the Neon database
+    autoDeployTrigger: checksPass # deploy only after CI succeeds
     healthCheckPath: /api/health
     envVars:
       - key: DATABASE_URL # Neon connection string

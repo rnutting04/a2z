@@ -32,7 +32,7 @@ Tests: `.venv/bin/python -m pytest` in `backend`, `npm test` in `frontend`.
 3. Enter the connection string as `DATABASE_URL`, and make up a `SIGNUP_CODE` of 10 characters or more.
 4. Open the site, choose Create an account, and use the invite code.
 
-Later pushes to `main` deploy automatically. The free service sleeps after 15 idle minutes, so the first visit after that takes about a minute.
+Later pushes to `main` deploy automatically once CI passes, as long as Render has access to the GitHub repo. The free service sleeps after 15 idle minutes, so the first visit after that takes about a minute.
 
 ## Reset a password
 

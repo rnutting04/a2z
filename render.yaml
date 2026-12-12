@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: a2z
+    runtime: docker
+    plan: free
+    region: virginia # same area as the Neon database
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL # Neon connection string
+        sync: false
+      - key: SIGNUP_CODE # needed to create an account, 10 characters or more
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
